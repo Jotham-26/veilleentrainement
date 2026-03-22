@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Création et entraînement de modèle</title>
+</head>
+<body>
+
+<header>
+    <h1>CRÉATION ET ENTRAÎNEMENT DE MODÈLE</h1>
+</header>
+
+<section class="intro">
+    <h1>INTRODUCTION</h1>
+    <p>
+        La création et l'entraînement de modèles constituent le cœur de l'intelligence artificielle et du machine learning. 
+        Cette discipline consiste à concevoir des algorithmes capables d'apprendre à partir de données pour effectuer des tâches 
+        spécifiques : classification, prédiction, reconnaissance d'images, traitement du langage naturel, etc. 
+        Maîtriser ce processus est essentiel pour tout data scientist ou ingénieur en IA.
+    </p>
+</section>
+
+<section class="collete">
+    <h2>LES ÉTAPES CLÉS DE LA CRÉATION D'UN MODÈLE</h2>
+
+    <div>
+        <h3> Définition du problème</h3>
+        <p>
+            Avant toute chose, il faut définir clairement le problème à résoudre :
+        </p>
+        <ul>
+            <li><strong>Classification :</strong> Attribuer une catégorie (ex: spam ou non spam, chat ou chien).</li>
+            <li><strong>Régression :</strong> Prédire une valeur continue (ex: prix d'un bien immobilier).</li>
+            <li><strong>Clustering :</strong> Regrouper des données similaires sans étiquettes pré-définies.</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Collecte et préparation des données</h3>
+        <p>
+            C'est l'étape la plus chronophage (souvent 80% du temps) :
+        </p>
+        <ul>
+            <li><strong>Sources :</strong> Bases de données, fichiers CSV, API, web scraping, datasets publics (Kaggle, UCI).</li>
+            <li><strong>Nettoyage :</strong> Gestion des valeurs manquantes, suppression des doublons, correction des erreurs.</li>
+            <li><strong>Transformation :</strong> Normalisation, standardisation, encodage des variables catégorielles.</li>
+            <li><strong>Division :</strong> Séparation en ensembles d'entraînement (70-80%), de validation (10-15%) et de test (10-15%).</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Choix de l'algorithme</h3>
+        <p>
+            Le choix dépend du type de problème et de la nature des données :
+        </p>
+        <ul>
+            <li><strong>Régression linéaire/logistique :</strong> Modèles simples et interprétables.</li>
+            <li><strong>Arbres de décision / Random Forest :</strong> Robuste et gère bien les non-linéarités.</li>
+            <li><strong>SVM (Support Vector Machines) :</strong> Efficace pour la classification en haute dimension.</li>
+            <li><strong>Réseaux de neurones :</strong> Pour les problèmes complexes (images, texte, séquences).</li>
+            <li><strong>Gradient Boosting (XGBoost, LightGBM) :</strong> Très performant pour les données tabulaires.</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Entraînement du modèle</h3>
+        <p>
+            Le modèle "apprend" à partir des données d'entraînement en ajustant ses paramètres pour minimiser une fonction de perte.
+            On utilise des frameworks comme :
+        </p>
+        <ul>
+            <li><strong>Scikit-learn :</strong> Pour les algorithmes classiques.</li>
+            <li><strong>TensorFlow / Keras :</strong> Pour les réseaux de neurones.</li>
+            <li><strong>PyTorch :</strong> Flexible et très utilisé en recherche.</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Évaluation et optimisation</h3>
+        <p>
+            On teste la performance du modèle sur l'ensemble de validation/test avec des métriques adaptées :
+        </p>
+        <ul>
+            <li><strong>Classification :</strong> Précision, rappel, F1-score, courbe ROC.</li>
+            <li><strong>Régression :</strong> Erreur quadratique moyenne (MSE), R².</li>
+            <li><strong>Optimisation :</strong> Ajustement des hyperparamètres (Grid Search, Random Search).</li>
+        </ul>
+    </div>
+</section>
+
+<section class="dataset">
+    <h2>BONNES PRATIQUES</h2>
+    <ul>
+        <li><strong>Éviter le surapprentissage (overfitting) :</strong> Utiliser la régularisation, le dropout, ou simplifier le modèle.</li>
+        <li><strong>Validation croisée :</strong> Pour une évaluation plus robuste.</li>
+        <li><strong>Suivi des expériences :</strong> Utiliser des outils comme MLflow pour tracker les paramètres et les performances.</li>
+    </ul>
+</section>
+
+<section class="conclusion">
+    <h1>CONCLUSION</h1>
+    <p>
+        La création et l'entraînement de modèles est un processus itératif qui demande à la fois des compétences techniques 
+        et une bonne compréhension des données. Maîtriser ces étapes permet de développer des solutions d'IA performantes 
+        et adaptées aux besoins métier.
+    </p>
+</section>
+
+</body>
+</html>
